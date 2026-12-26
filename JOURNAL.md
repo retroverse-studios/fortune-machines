@@ -7,3 +7,5 @@
 **Painting.** The eight machines came out at the first try and stood in a row as if they had been painted together, except BIORON, which needs three waves and never got more than two and a half. A program draws them on its screen now, and they are the real ones: 23, 28 and 33 days. The first dust sheets showed a yellow locker underneath, whatever machine was meant to be there. Asking for cloth, and not mentioning a machine at all, worked.
 
 **A coin.** The button lights the three working machines in turn, slows down and stops at one. Each is as likely as the others.
+
+**Its own address.** Michael added the DNS entry the same afternoon, and the arcade is at fortune.retroverse.studio.
