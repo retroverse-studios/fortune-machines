@@ -121,7 +121,7 @@ def page(n, s):
   </section>
   <section class="kin">
     <h2>The Fortune Machines</h2>
-    <p>{up} is one of eight, and three can be played from start to finish. They stand together in <a href="https://fortune.retroverse.studio/">the arcade</a>.</p>
+    <p>{up} is one of eight, and four can be played from start to finish. They stand together in <a href="https://fortune.retroverse.studio/">the arcade</a>.</p>
     <ul>
 {kin}
     </ul>

@@ -11,3 +11,5 @@
 **Its own address.** Michael added the DNS entry the same afternoon, and the arcade is at fortune.retroverse.studio.
 
 **A page for each.** The five that are not finished have pages of their own now. One program, `tools/soon.py`, writes them all from the paintings here. HEXON has its coins to throw. The arcade links to the pages when a sheet is lifted.
+
+**The first sheet comes off.** HEXON is finished, with a manual, and Michael asked for its sheet to be lifted. Four machines are on.
