@@ -1,0 +1,9 @@
+# The Fortune Machines: the journal
+
+**The question, 2026-12-26.** The series had a name and a shelf on the RetroVerse 2600 page, with three machines on it. Then five more were named in a day. Michael asked whether they should have a page of their own, the Atari 2600 ones especially.
+
+**An arcade.** The three that work are a tin robot, a planet clock and a doll with cards, so they already were machines. The page is a row of eight cabinets in a dark room, side by side, painted like the boxes of the 1980s. Three are lit. The other five are under dust sheets that you can lift.
+
+**Painting.** The eight machines came out at the first try and stood in a row as if they had been painted together, except BIORON, which needs three waves and never got more than two and a half. A program draws them on its screen now, and they are the real ones: 23, 28 and 33 days. The first dust sheets showed a yellow locker underneath, whatever machine was meant to be there. Asking for cloth, and not mentioning a machine at all, worked.
+
+**A coin.** The button lights the three working machines in turn, slows down and stops at one. Each is as likely as the others.
