@@ -6,6 +6,7 @@ The Fortune Machines' front page is made with the help of generative AI models. 
 
 - **The page.** Suggested a dark arcade with the unfinished machines under dust sheets, and wrote the words, the HTML, the styles and the script.
 - **The paintings.** An image model painted every machine and every sheet, from descriptions that a language model wrote. They are in `tools/paint.py`. The three waves on BIORON's screen are drawn by a program, because the image model never managed three.
+- **The pages of the five unfinished machines.** Wrote them too, with one program, `tools/soon.py`.
 - **The tools and documents.** Wrote everything in `tools/`, the README, the journal and this page.
 
 ## What I did

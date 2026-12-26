@@ -16,7 +16,7 @@ M = [
          real="The places of the Sun, the Moon and the planets, checked for every day of 200 years."),
     dict(id="arcanon", about="Tarot cards", line="Think of a question, hold the button while the cards shuffle, and turn some over.", ready=True, big=True,
          real="The shuffle. Every card is as likely as any other."),
-    dict(id="hexon", about="The I Ching", line="Throw three coins, six times. Each throw makes a line, and six lines make one of 64 figures.", sheet="a",
+    dict(id="hexon", about="The I Ching", line="Throw three coins, six times. Each throw makes a line, and six lines make one of 64 figures.", sheet="a", go="Its coins can be thrown now",
          real="The coins, which are fair."),
     dict(id="esperon", about="Lenormand cards", line="Thirty-six plain pictures, read in pairs. They began as a board game with dice, and you will be able to play that too.", sheet="b",
          real="The shuffle and the dice, which will be fair. So will the board game."),
@@ -42,7 +42,7 @@ def machine(m):
         act = f'<button type="button" aria-expanded="false" aria-controls="about-{n}">Lift the sheet</button>'
     about = f'<p>{html.escape(m["line"])}</p>'
     if not m.get("ready"):
-        about = f'<div class="hidden" id="about-{n}" hidden>{about}<p><a href="{GH}{n}-2600">Watch it being made</a></p></div>'
+        about = f'<div class="hidden" id="about-{n}" hidden>{about}<p><a href="https://{n}-2600.retroverse.studio/">{m.get("go", "See its page")}</a></p></div>'
     return f'''      <li class="machine{' ready' if m.get('ready') else ''}" id="{n}">
         <div class="stand">{pics}</div>
         <h2>{up}</h2>
@@ -108,5 +108,6 @@ PAGE = f'''<!doctype html>
 </body>
 </html>
 '''
-open(os.path.join(HERE, "site", "index.html"), "w").write(PAGE)
-print(len(ready), "on,", len(M) - len(ready), "under sheets")
+if __name__ == "__main__":
+    open(os.path.join(HERE, "site", "index.html"), "w").write(PAGE)
+    print(len(ready), "on,", len(M) - len(ready), "under sheets")
