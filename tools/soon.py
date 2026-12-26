@@ -17,8 +17,8 @@ SOON = {
     "hexon": dict(
         light="#e8a13a", dark="#3b0a0d", kind="An I Ching toy for the Atari 2600",
         line="Think of a question and throw three coins, six times. Each throw makes a line, and six lines make one of 64 figures. Some lines change, and turn it into another.",
-        state="The coins can be thrown now. The words for the 64 figures are still to come.",
-        about=[("Two halves", "The figure you throw is how things are. The figure it changes into is where they are going. Each will have something to say, and so will every line that changes."),
+        state="An early build. It plays from the first throw to the last word.",
+        about=[("Two halves", "The figure you throw is how things are. The figure it changes into is where they are going. Each has something to say, and so does every line that changes."),
                ("An old book", "The I Ching is a very old Chinese book, and people still use it. Its meaning belongs to that tradition. HEXON may tease you, and it will leave the book alone."),
                ("Fair coins", "Each coin is as likely to land one way as the other. A line changes one time in four.")]),
     "esperon": dict(
@@ -61,12 +61,12 @@ PLAY = '''  <section class="play" id="play">
       <h2>Throw the coins</h2>
       <ol>
         <li>Hold the button to shake them, and let go to throw. Do that six times. The figure builds from the bottom up.</li>
-        <li>Lines that are about to change glow. Press once to change them.</li>
-        <li>Press again to start another.</li>
+        <li>Then press to turn the pages: the figure’s two halves, its name, and how things are. A line that is about to change glows, and has a page of its own.</li>
+        <li>The lines change, and the new figure says what it is turning into.</li>
       </ol>
-      <p class="act"><button class="fire" id="fire" type="button" disabled>Hold to shake</button><button id="sound" type="button">Sound on</button></p>
-      <p class="small">On a keyboard, the button is Space. This is the first screen of an early build, running in an Atari 2600 emulator in your browser. The colours behind the figure stand for its two halves.</p>
-      <p class="small"><a href="hexon.bin" download>Download the cartridge file</a> for Stella or a flash cartridge.</p>
+      <p class="act"><button class="fire" id="fire" type="button" disabled>Hold, or press</button><button id="sound" type="button">Sound on</button></p>
+      <p class="small">On a keyboard, the button is Space. It runs in an Atari 2600 emulator in your browser. The colours behind the figure stand for its two halves.</p>
+      <p class="small"><a href="hexon.bin" download>Download the cartridge file</a> for Stella or a flash cartridge. It is a 64K cartridge of the kind called 3E, and some flash cartridges want the file’s name to end in .3e.</p>
     </div>
   </section>
 '''

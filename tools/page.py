@@ -16,7 +16,7 @@ M = [
          real="The places of the Sun, the Moon and the planets, checked for every day of 200 years."),
     dict(id="arcanon", about="Tarot cards", line="Think of a question, hold the button while the cards shuffle, and turn some over.", ready=True, big=True,
          real="The shuffle. Every card is as likely as any other."),
-    dict(id="hexon", about="The I Ching", line="Throw three coins, six times. Each throw makes a line, and six lines make one of 64 figures.", sheet="a", go="Its coins can be thrown now",
+    dict(id="hexon", about="The I Ching", line="Throw three coins, six times. Each throw makes a line, and six lines make one of 64 figures.", sheet="a", go="Play an early build",
          real="The coins, which are fair."),
     dict(id="esperon", about="Lenormand cards", line="Thirty-six plain pictures, read in pairs. They began as a board game with dice, and you will be able to play that too.", sheet="b",
          real="The shuffle and the dice, which will be fair. So will the board game."),
