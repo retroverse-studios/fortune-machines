@@ -143,6 +143,8 @@ def save(im, path, size, **kw):
 
 
 for n, s in SOON.items():
+    if n == "hexon":                    # it has a page of its own now, in its own project
+        continue
     out = os.path.join(os.path.dirname(HERE), f"{n}-2600", "site")
     os.makedirs(os.path.join(out, "img"), exist_ok=True)
     os.makedirs(os.path.join(out, "fonts"), exist_ok=True)
@@ -153,12 +155,10 @@ for n, s in SOON.items():
             shutil.copyfile(os.path.join(SITE, "fonts", f), os.path.join(out, "fonts", f))
     shutil.copyfile(os.path.join(SITE, "icon.svg"), os.path.join(out, "icon.svg"))
     shutil.copyfile(os.path.join(HERE, "soon", "style.css"), os.path.join(out, "style.css"))
-    js = "play.js" if n == "hexon" else "sheet.js"
-    shutil.copyfile(os.path.join(HERE, "soon", js), os.path.join(out, js))
+    shutil.copyfile(os.path.join(HERE, "soon", "sheet.js"), os.path.join(out, "sheet.js"))
     shutil.copyfile(os.path.join(SITE, "img", f"{n}.webp"), os.path.join(out, "img", f"{n}.webp"))
-    if n != "hexon":
-        sh = next(m["sheet"] for m in M if m["id"] == n)
-        shutil.copyfile(os.path.join(SITE, "img", f"sheet-{sh}.webp"), os.path.join(out, "img", "sheet.webp"))
+    sh = next(m["sheet"] for m in M if m["id"] == n)
+    shutil.copyfile(os.path.join(SITE, "img", f"sheet-{sh}.webp"), os.path.join(out, "img", "sheet.webp"))
     for m in M:                          # the neighbours: lit if they work, under a sheet if not
         if m["id"] != n:
             pic = m["id"] if m["id"] in READY or m["id"] == "hexon" else f'sheet-{m["sheet"]}'
