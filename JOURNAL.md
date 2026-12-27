@@ -13,3 +13,5 @@
 **A page for each.** The five that are not finished have pages of their own now. One program, `tools/soon.py`, writes them all from the paintings here. HEXON has its coins to throw. The arcade links to the pages when a sheet is lifted.
 
 **The first sheet comes off.** HEXON is finished, with a manual, and Michael asked for its sheet to be lifted. Four machines are on.
+
+**A reading comes through the sheet.** ESPERON's cartridge sends a reading to a phone now, though its front page is still covered. `tools/soon.py` gives that page a line that hands a reading on to the report page beside it.

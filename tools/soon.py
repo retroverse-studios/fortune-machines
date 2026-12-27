@@ -2,7 +2,7 @@
 
     python3 tools/soon.py
 
-It fills ../hexon-2600/site and so on. Every page stands by itself: the pictures,
+It fills ../runon-2600/site and so on. Every page stands by itself: the pictures,
 fonts and styles are copied in. When a machine gets a page of its own making,
 take it out of SOON, so that this does not write over it. Needs Pillow.
 """
@@ -24,10 +24,11 @@ SOON = {
     "esperon": dict(
         light="#8fd0a8", dark="#12301f", kind="Lenormand cards for the Atari 2600",
         line="Thirty-six cards with one plain picture each: a ship, a key, a fox, a letter. One card says little alone, so you read them in pairs.",
-        state="There is a plan and no cartridge yet. The board and the dice come first.",
-        about=[("A game first", "Before anybody told fortunes with these pictures, they were the squares of a board game, the Game of Hope. The plan is to have the game as well, with dice."),
+        state="It is being built. The cartridge tells a fortune and plays the old board game, and this page opens when it is finished.",
+        reads=20,
+        about=[("A game first", "Before anybody told fortunes with these pictures, they were the squares of a board game, the Game of Hope. The cartridge plays that game too, with dice."),
                ("Then a fortune", "The second card of a pair colours the first. A letter is one thing beside a key, and another beside a fox."),
-               ("Fair cards", "The shuffle and the dice will be fair. The meanings came later than the game, and belong to the tradition that grew up around it.")]),
+               ("Fair cards", "The shuffle and the dice are fair. The meanings came later than the game, and belong to the tradition that grew up around it.")]),
     "runon": dict(
         light="#e0a765", dark="#2e1a0c", kind="A rune toy for the Atari 2600",
         line="A bag of stones with a rune on each. Draw some, or cast them all on a cloth and read the ones that land face up.",
@@ -83,6 +84,8 @@ def page(n, s):
         act = '<button class="go" id="lift" type="button" aria-pressed="false">Lift the sheet</button>'
     kin = "\n".join(f'      <li><a href="https://{m["id"]}-2600.retroverse.studio/"><img src="img/kin-{m["id"]}.webp" width="150" height="314" alt="" loading="lazy">{m["id"].upper()}<span>{html.escape(m["about"])}</span></a></li>'
                     for m in M if m["id"] != n)
+    # a QR code on the cartridge opens this page with the reading after the #: on to the page that tells it
+    reads = '\n<script>if (/^#\\d{%d}$/.test(location.hash)) location.replace("report.html" + location.hash);</script>' % s["reads"] if "reads" in s else ""
     about = "\n".join(f'    <div><h2>{html.escape(h)}</h2><p>{html.escape(t)}</p></div>' for h, t in s["about"])
     url = f"https://{n}-2600.retroverse.studio/"
     return f'''<!doctype html>
@@ -102,7 +105,7 @@ def page(n, s):
 <link rel="canonical" href="{url}">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css">{reads}
 </head>
 <body style="--light: {s["light"]}; --dark: {s["dark"]}">
 <header>
