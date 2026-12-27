@@ -26,6 +26,7 @@ SOON = {
         line="Thirty-six cards with one plain picture each: a ship, a key, a fox, a letter. One card says little alone, so you read them in pairs.",
         state="It is being built. The cartridge tells a fortune and plays the old board game, and this page opens when it is finished.",
         reads=20,
+        more=' Its <a href="manual.html">manual</a> and <a href="print.html">things to print</a> are ready now: the cards to cut out, a poster, a booklet and a box.',
         about=[("A game first", "Before anybody told fortunes with these pictures, they were the squares of a board game, the Game of Hope. The cartridge plays that game too, with dice."),
                ("Then a fortune", "The second card of a pair colours the first. A letter is one thing beside a key, and another beside a fox."),
                ("Fair cards", "The shuffle and the dice are fair. The meanings came later than the game, and belong to the tradition that grew up around it.")]),
@@ -84,8 +85,9 @@ def page(n, s):
         act = '<button class="go" id="lift" type="button" aria-pressed="false">Lift the sheet</button>'
     kin = "\n".join(f'      <li><a href="https://{m["id"]}-2600.retroverse.studio/"><img src="img/kin-{m["id"]}.webp" width="150" height="314" alt="" loading="lazy">{m["id"].upper()}<span>{html.escape(m["about"])}</span></a></li>'
                     for m in M if m["id"] != n)
+    doc = lambda md, page: page if "more" in s else f"{GH}{n}-2600/blob/main/{md}"      # a machine with a manual has pages of its documents too
     # a QR code on the cartridge opens this page with the reading after the #: on to the page that tells it
-    reads = '\n<script>if (/^#\\d{%d}$/.test(location.hash)) location.replace("report.html" + location.hash);</script>' % s["reads"] if "reads" in s else ""
+    reads = '\n<script>if (/^#\\d{%d}$/.test(location.hash)) location.replace("report.html" + location.hash);\nif (location.hash === "#pack") location.replace("report.html#make");</script>' % s["reads"] if "reads" in s else ""
     about = "\n".join(f'    <div><h2>{html.escape(h)}</h2><p>{html.escape(t)}</p></div>' for h, t in s["about"])
     url = f"https://{n}-2600.retroverse.studio/"
     return f'''<!doctype html>
@@ -113,8 +115,8 @@ def page(n, s):
     <p class="kind">{s["kind"]}</p>
     <h1>{up}</h1>
     <p class="line">{html.escape(s["line"])}</p>
-    <p class="state">{html.escape(s["state"])}</p>
-    <p class="act">{act}<a href="{GH}{n}-2600/blob/main/JOURNAL.md">Watch it being made</a></p>
+    <p class="state">{html.escape(s["state"])}{s.get("more", "")}</p>
+    <p class="act">{act}<a href="{doc("JOURNAL.md", "journal.html")}">Watch it being made</a></p>
   </div>
   <div class="stand" id="stand">{stand}</div>
 </header>
@@ -132,7 +134,7 @@ def page(n, s):
 </main>
 <footer>
   <p>{FAIR}</p>
-  <p>{up} is Michael Borck’s idea, made with the help of generative AI models, the paintings here included. <a href="{GH}{n}-2600/blob/main/AI-USE.md">How AI was used</a> says which parts. It is free, and <a href="{GH}{n}-2600">the code is open</a>.</p>
+  <p>{up} is Michael Borck’s idea, made with the help of generative AI models, the paintings here included. <a href="{doc("AI-USE.md", "ai-use.html")}">How AI was used</a> says which parts. It is free, and <a href="{GH}{n}-2600">the code is open</a>.</p>
   <p>From <a href="https://2600.retroverse.studio/">RetroVerse 2600</a>. Not made or endorsed by Atari.</p>
 </footer>
 <script src="{"play.js" if play else "sheet.js"}"></script>
