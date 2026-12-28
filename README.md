@@ -8,7 +8,7 @@ An arcade of fortune tellers for the Atari 2600, at **https://fortune.retroverse
 | [ASTRON](https://github.com/retroverse-studios/astron-2600) | The sky on the day you were born | [Play](https://astron-2600.retroverse.studio/) |
 | [ARCANON](https://github.com/retroverse-studios/arcanon-2600) | Tarot cards | [Play](https://arcanon-2600.retroverse.studio/) |
 | [HEXON](https://github.com/retroverse-studios/hexon-2600) | The I Ching, with three coins | [Throw the coins](https://hexon-2600.retroverse.studio/) |
-| [ESPERON](https://github.com/retroverse-studios/esperon-2600) | Lenormand cards | [Its page](https://esperon-2600.retroverse.studio/) |
+| [ESPERON](https://github.com/retroverse-studios/esperon-2600) | Lenormand cards, and a dice game | [Take a card](https://esperon-2600.retroverse.studio/) |
 | [RUNON](https://github.com/retroverse-studios/runon-2600) | Runes | [Its page](https://runon-2600.retroverse.studio/) |
 | [SABLON](https://github.com/retroverse-studios/sablon-2600) | Geomancy, marks in the sand | [Its page](https://sablon-2600.retroverse.studio/) |
 | [BIORON](https://github.com/retroverse-studios/bioron-2600) | Biorhythms | [Its page](https://bioron-2600.retroverse.studio/) |

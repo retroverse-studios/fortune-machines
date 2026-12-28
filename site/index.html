@@ -17,7 +17,7 @@
 <header>
   <h1>The Fortune Machines</h1>
   <div>
-    <p>An arcade of fortune tellers for the Atari 2600, and you can play them here in your browser. Four are switched on. The others are still under their sheets.</p>
+    <p>An arcade of fortune tellers for the Atari 2600, and you can play them here in your browser. Five are switched on. The others are still under their sheets.</p>
     <p class="act"><button class="go" type="button" id="coin">Drop a coin and let it choose</button></p>
     <p id="chose" role="status"></p>
   </div>
@@ -53,12 +53,12 @@
         <p>Throw three coins, six times. Each throw makes a line, and six lines make one of 64 figures.</p>
         <p class="act"><a class="go" href="https://hexon-2600.retroverse.studio/">Play HEXON</a><a href="https://hexon.retroverse.studio/">The big web version</a></p>
       </li>
-      <li class="machine" id="esperon">
-        <div class="stand"><img class="under" src="img/esperon.webp" width="520" height="1090" alt="" loading="lazy"><img class="sheet" src="img/sheet-b.webp" width="520" height="1090" alt="" loading="lazy"></div>
+      <li class="machine ready" id="esperon">
+        <div class="stand"><img src="img/esperon.webp" width="520" height="1090" alt=""></div>
         <h2>ESPERON</h2>
         <p class="about">Lenormand cards</p>
-        <div class="hidden" id="about-esperon" hidden><p>Thirty-six plain pictures, read in pairs. They began as a board game with dice, and you will be able to play that too.</p><p><a href="https://esperon-2600.retroverse.studio/">See its page</a></p></div>
-        <p class="act"><button type="button" aria-expanded="false" aria-controls="about-esperon">Lift the sheet</button></p>
+        <p>Shuffle thirty-six plain pictures and read the ones around yours, in pairs. They began as a board game with dice, and you can play that too.</p>
+        <p class="act"><a class="go" href="https://esperon-2600.retroverse.studio/">Play ESPERON</a></p>
       </li>
       <li class="machine" id="runon">
         <div class="stand"><img class="under" src="img/runon.webp" width="520" height="1090" alt="" loading="lazy"><img class="sheet" src="img/sheet-c.webp" width="520" height="1090" alt="" loading="lazy"></div>
@@ -91,7 +91,7 @@
       <div><dt>ASTRON</dt><dd>The places of the Sun, the Moon and the planets, checked for every day of 200 years.</dd></div>
       <div><dt>ARCANON</dt><dd>The shuffle. Every card is as likely as any other.</dd></div>
       <div><dt>HEXON</dt><dd>The coins, which are fair.</dd></div>
-      <div><dt>ESPERON</dt><dd>The shuffle and the dice, which will be fair. So will the board game.</dd></div>
+      <div><dt>ESPERON</dt><dd>The shuffle and the dice, which are fair. So is the board game.</dd></div>
       <div><dt>RUNON</dt><dd>The letters. People wrote with them for over a thousand years.</dd></div>
       <div><dt>SABLON</dt><dd>The sums, which are only odd and even.</dd></div>
       <div><dt>BIORON</dt><dd>The sums. The idea has been tested many times, and it does not work.</dd></div>
@@ -100,9 +100,8 @@
   <section class="how">
     <div>
       <h2>Take it home</h2>
-      <p>Each machine is a cartridge for a console from 1977. The files are free: play them here, in the Stella emulator, or from a flash cartridge on a real Atari. The four that work each have a manual, and three of them have a box and a label to print.</p>
-      <p>When a reading ends, the Atari draws a code for your phone to read. The page it opens can print the reading, or keep it in your own browser, and has a button for the full reading on the bigger version.</p>
-      <p><b>It is private, unless you share it.</b> No server gets your reading. It is in the part of the link after the #, and a browser keeps that part to itself.</p>
+      <p>Each machine is a cartridge for a console from 1977. The files are free: play them here, in the Stella emulator, or from a flash cartridge on a real Atari. The five that work each have a manual, and a box and a label to print.</p>
+      <p>When a reading ends, the Atari draws a code for your phone to read. The page it opens can print the reading, or keep it in your own browser. Nothing is sent to us.</p>
     </div>
     <div>
       <h2>Who made them</h2>

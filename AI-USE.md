@@ -6,12 +6,12 @@ The Fortune Machines' front page is made with the help of generative AI models. 
 
 - **The page.** Suggested a dark arcade with the unfinished machines under dust sheets, and wrote the words, the HTML, the styles and the script.
 - **The paintings.** An image model painted every machine and every sheet, from descriptions that a language model wrote. They are in `tools/paint.py`. The three waves on BIORON's screen are drawn by a program, because the image model never managed three.
-- **The pages of the five unfinished machines.** Wrote them too, with one program, `tools/soon.py`.
+- **The pages of the unfinished machines.** Wrote them too, with one program, `tools/soon.py`.
 - **The tools and documents.** Wrote everything in `tools/`, the README, the journal and this page.
 
 ## What I did
 
-I asked for the first three machines, chose what would follow them, and agreed to the names. I said when HEXON's sheet should come off. I asked for one place where the Atari 2600 ones can be found together, and said that everything is to be free.
+I asked for the first three machines, chose what would follow them, and agreed to the names. I said when HEXON's sheet should come off, and ESPERON's. I asked for one place where the Atari 2600 ones can be found together, and said that everything is to be free.
 
 I have followed the Atari 2600 scene for years and I am not an expert on this machine. The people who worked out how to program it are.
 

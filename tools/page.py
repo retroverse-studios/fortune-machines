@@ -18,8 +18,8 @@ M = [
          real="The shuffle. Every card is as likely as any other."),
     dict(id="hexon", about="The I Ching", line="Throw three coins, six times. Each throw makes a line, and six lines make one of 64 figures.", ready=True, big=True,
          real="The coins, which are fair."),
-    dict(id="esperon", about="Lenormand cards", line="Thirty-six plain pictures, read in pairs. They began as a board game with dice, and you will be able to play that too.", sheet="b",
-         real="The shuffle and the dice, which will be fair. So will the board game."),
+    dict(id="esperon", about="Lenormand cards", line="Shuffle thirty-six plain pictures and read the ones around yours, in pairs. They began as a board game with dice, and you can play that too.", ready=True,
+         real="The shuffle and the dice, which are fair. So is the board game."),
     dict(id="runon", about="Runes", line="Three old rows of runes in a bag of stones, and a cloth to cast them on.", sheet="c",
          real="The letters. People wrote with them for over a thousand years."),
     dict(id="sablon", about="Geomancy", line="Tap marks in the sand without counting. Odd and even do the rest.", sheet="b",
@@ -94,7 +94,7 @@ PAGE = f'''<!doctype html>
   <section class="how">
     <div>
       <h2>Take it home</h2>
-      <p>Each machine is a cartridge for a console from 1977. The files are free: play them here, in the Stella emulator, or from a flash cartridge on a real Atari. The four that work each have a manual, and three of them have a box and a label to print.</p>
+      <p>Each machine is a cartridge for a console from 1977. The files are free: play them here, in the Stella emulator, or from a flash cartridge on a real Atari. The five that work each have a manual, and a box and a label to print.</p>
       <p>When a reading ends, the Atari draws a code for your phone to read. The page it opens can print the reading, or keep it in your own browser. Nothing is sent to us.</p>
     </div>
     <div>
