@@ -24,7 +24,7 @@ SOON = {
     "sablon": dict(
         light="#f0c896", dark="#41241a", kind="A geomancy toy for the Atari 2600",
         line="Tap some marks in the sand without counting them. Odd makes one dot and even makes two. Four rows of dots make a figure.",
-        state="It is being made, and it already gives a whole reading. The title picture, the manual and the box are still to come.",
+        state="It is being made, and it already gives a whole reading. The manual and the box are still to come.",
         digits=11,                       # it sends readings by QR code: how many digits, for report.html beside this page
         about=[("Down to one", "You make four figures. The rest are worked out from them, by adding, until one is left. It is called the Judge."),
                ("Odd and even", "That is all the arithmetic there is, and a computer is made of it. Four figures make 65,536 different charts."),
