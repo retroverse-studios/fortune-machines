@@ -24,7 +24,8 @@ SOON = {
     "sablon": dict(
         light="#f0c896", dark="#41241a", kind="A geomancy toy for the Atari 2600",
         line="Tap some marks in the sand without counting them. Odd makes one dot and even makes two. Four rows of dots make a figure.",
-        state="There is a plan and no cartridge yet. The figures adding themselves up come first.",
+        state="It is being made, and it already gives a whole reading. The title picture, the manual and the box are still to come.",
+        digits=11,                       # it sends readings by QR code: how many digits, for report.html beside this page
         about=[("Down to one", "You make four figures. The rest are worked out from them, by adding, until one is left. It is called the Judge."),
                ("Odd and even", "That is all the arithmetic there is, and a computer is made of it. Four figures make 65,536 different charts."),
                ("The sums are real", "They can be checked on paper. The meanings belong to the tradition.")]),
@@ -47,6 +48,10 @@ def page(n, s):
                     for m in M if m["id"] != n)
     about = "\n".join(f'    <div><h2>{html.escape(h)}</h2><p>{html.escape(t)}</p></div>' for h, t in s["about"])
     url = f"https://{n}-2600.retroverse.studio/"
+    hand = saved = ""
+    if "digits" in s:                    # the code on the television leads to this page, and the reading is at report.html
+        hand = f'''\n<script>if (/^#\\d{{{s["digits"]}}}$/.test(location.hash)) location.replace("report.html" + location.hash);</script>'''
+        saved = '<a href="report.html">Readings</a>'
     return f'''<!doctype html>
 <html lang="en">
 <!-- Written by tools/soon.py in github.com/retroverse-studios/fortune-machines -->
@@ -64,7 +69,7 @@ def page(n, s):
 <link rel="canonical" href="{url}">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css">{hand}
 </head>
 <body style="--light: {s["light"]}; --dark: {s["dark"]}">
 <header>
@@ -73,7 +78,7 @@ def page(n, s):
     <h1>{up}</h1>
     <p class="line">{html.escape(s["line"])}</p>
     <p class="state">{html.escape(s["state"])}</p>
-    <p class="act"><button class="go" id="lift" type="button" aria-pressed="false">Lift the sheet</button><a href="{GH}{n}-2600/blob/main/JOURNAL.md">Watch it being made</a></p>
+    <p class="act"><button class="go" id="lift" type="button" aria-pressed="false">Lift the sheet</button><a href="{GH}{n}-2600/blob/main/JOURNAL.md">Watch it being made</a>{saved}</p>
   </div>
   <div class="stand" id="stand">{stand}</div>
 </header>
