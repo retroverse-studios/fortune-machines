@@ -25,3 +25,5 @@
 **The second sheet comes off, 2026-12-28.** ESPERON has a page of its own that plays it, and Michael said its sheet could come off. Five machines are on, and `tools/soon.py` writes only the three that are left.
 
 **A bigger ESPERON, 2026-12-28.** The web version is live, so its machine in the arcade has a second link, as the other four have.
+
+**A second reading through a sheet, 2026-12-29.** SABLON is being built, and its cartridge sends a reading to a phone. As ESPERON's did, its front page stays covered and hands the reading on to its report. `tools/soon.py` does that for any machine that says how many digits its link has.
