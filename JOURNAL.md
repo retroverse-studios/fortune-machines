@@ -19,3 +19,5 @@
 **Things to print, before the cartridge is finished.** ESPERON has a manual, a pack to cut out, a poster, a booklet and a box. Its page links to them from under the sheet, and to its own journal and AI page instead of GitHub's.
 
 **The same help everywhere, 2026-12-28.** Michael asked for a short page on how it works in every machine, all alike, with a colour for each part. ESPERON has the first one. NUMERON, ASTRON, ARCANON and HEXON got it the same day, each with its own words. Then Michael asked for a code that opens the manual on a phone, and it is behind the same page in all five. `how/` says how to give it to the next machine.
+
+**White tells, yellow does, 2026-12-28.** Michael asked what the machines did with the colours of their two lines of words. Each did something else. Now white tells you something, yellow is for the stick and fire, and the other colours belong to the reading. The rule is in `how/README.md` for the next machine.
