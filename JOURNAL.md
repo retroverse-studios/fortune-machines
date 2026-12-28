@@ -23,3 +23,5 @@
 **White tells, yellow does, 2026-12-28.** Michael asked what the machines did with the colours of their two lines of words. Each did something else. Now white tells you something, yellow is for the stick and fire, and the other colours belong to the reading. The rule is in `how/README.md` for the next machine.
 
 **The second sheet comes off, 2026-12-28.** ESPERON has a page of its own that plays it, and Michael said its sheet could come off. Five machines are on, and `tools/soon.py` writes only the three that are left.
+
+**A bigger ESPERON, 2026-12-28.** The web version is live, so its machine in the arcade has a second link, as the other four have.

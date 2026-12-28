@@ -18,7 +18,7 @@ M = [
          real="The shuffle. Every card is as likely as any other."),
     dict(id="hexon", about="The I Ching", line="Throw three coins, six times. Each throw makes a line, and six lines make one of 64 figures.", ready=True, big=True,
          real="The coins, which are fair."),
-    dict(id="esperon", about="Lenormand cards", line="Shuffle thirty-six plain pictures and read the ones around yours, in pairs. They began as a board game with dice, and you can play that too.", ready=True,
+    dict(id="esperon", about="Lenormand cards", line="Shuffle thirty-six plain pictures and read the ones around yours, in pairs. They began as a board game with dice, and you can play that too.", ready=True, big=True,
          real="The shuffle and the dice, which are fair. So is the board game."),
     dict(id="runon", about="Runes", line="Three old rows of runes in a bag of stones, and a cloth to cast them on.", sheet="c",
          real="The letters. People wrote with them for over a thousand years."),
