@@ -10,7 +10,7 @@ An arcade of fortune tellers for the Atari 2600, at **https://fortune.retroverse
 | [HEXON](https://github.com/retroverse-studios/hexon-2600) | The I Ching, with three coins | [Throw the coins](https://hexon-2600.retroverse.studio/) |
 | [ESPERON](https://github.com/retroverse-studios/esperon-2600) | Lenormand cards, and a dice game | [Take a card](https://esperon-2600.retroverse.studio/) |
 | [RUNON](https://github.com/retroverse-studios/runon-2600) | Runes | [Its page](https://runon-2600.retroverse.studio/) |
-| [SABLON](https://github.com/retroverse-studios/sablon-2600) | Geomancy, marks in the sand | [Its page](https://sablon-2600.retroverse.studio/) |
+| [SABLON](https://github.com/retroverse-studios/sablon-2600) | Geomancy, marks in the sand | [Poke the sand](https://sablon-2600.retroverse.studio/) |
 | [BIORON](https://github.com/retroverse-studios/bioron-2600) | Biorhythms | [Its page](https://bioron-2600.retroverse.studio/) |
 
 They are for fun. There is no scientific evidence that any of this tells anybody anything, and none of the machines predicts the future.

@@ -22,7 +22,7 @@ M = [
          real="The shuffle and the dice, which are fair. So is the board game."),
     dict(id="runon", about="Runes", line="Three old rows of runes in a bag of stones, and a cloth to cast them on.", sheet="c",
          real="The letters. People wrote with them for over a thousand years."),
-    dict(id="sablon", about="Geomancy", line="Tap marks in the sand without counting. Odd and even do the rest.", sheet="b",
+    dict(id="sablon", about="Geomancy", line="Ask it a yes or no question and tap marks in the sand, without counting. Odd and even do the rest.", ready=True,
          real="The sums, which are only odd and even."),
     dict(id="bioron", about="Biorhythms", line="A birthday and three waves. The craze of the 1970s, on the console of the 1970s.", sheet="a",
          real="The sums. The idea has been tested many times, and it does not work."),
@@ -94,7 +94,7 @@ PAGE = f'''<!doctype html>
   <section class="how">
     <div>
       <h2>Take it home</h2>
-      <p>Each machine is a cartridge for a console from 1977. The files are free: play them here, in the Stella emulator, or from a flash cartridge on a real Atari. The five that work each have a manual, and a box and a label to print.</p>
+      <p>Each machine is a cartridge for a console from 1977. The files are free: play them here, in the Stella emulator, or from a flash cartridge on a real Atari. The six that work each have a manual, and a box and a label to print.</p>
       <p>When a reading ends, the Atari draws a code for your phone to read. The page it opens can print the reading, or keep it in your own browser. Nothing is sent to us.</p>
     </div>
     <div>

@@ -21,15 +21,6 @@ SOON = {
         about=[("Three bags", "Choose the Elder Futhark, the Younger Futhark that the Vikings used, or the Anglo-Saxon runes. Each bag will have words of its own."),
                ("Letters", "Runes were letters, and people wrote with them. Reading them for yourself, as people do now, is mostly modern."),
                ("What these are not", "Hate groups misuse some runes. RUNON does not. A rune is always shown with its name and its place in its row, and none is used as an emblem.")]),
-    "sablon": dict(
-        light="#f0c896", dark="#41241a", kind="A geomancy toy for the Atari 2600",
-        line="Tap some marks in the sand without counting them. Odd makes one dot and even makes two. Four rows of dots make a figure.",
-        state="It gives a whole reading now, and this page opens when it is finished.",
-        more=' Its <a href="manual.html">manual</a> and <a href="print.html">things to print</a> are ready: a poster of the figures, a box and labels.',
-        digits=11,                       # it sends readings by QR code: how many digits, for report.html beside this page
-        about=[("Down to one", "You make four figures. The rest are worked out from them, by adding, until one is left. It is called the Judge."),
-               ("Odd and even", "That is all the arithmetic there is, and a computer is made of it. Four figures make 65,536 different charts."),
-               ("The sums are real", "They can be checked on paper. The meanings belong to the tradition.")]),
     "bioron": dict(
         light="#ff9a3c", dark="#3d1602", kind="Biorhythms for the Atari 2600",
         line="Enter a birthday and see three waves, for body, feelings and mind. They rise and fall in 23, 28 and 33 days.",
