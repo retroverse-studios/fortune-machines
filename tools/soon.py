@@ -24,7 +24,8 @@ SOON = {
     "sablon": dict(
         light="#f0c896", dark="#41241a", kind="A geomancy toy for the Atari 2600",
         line="Tap some marks in the sand without counting them. Odd makes one dot and even makes two. Four rows of dots make a figure.",
-        state="It is being made, and it already gives a whole reading. The manual and the box are still to come.",
+        state="It gives a whole reading now, and this page opens when it is finished.",
+        more=' Its <a href="manual.html">manual</a> and <a href="print.html">things to print</a> are ready: a poster of the figures, a box and labels.',
         digits=11,                       # it sends readings by QR code: how many digits, for report.html beside this page
         about=[("Down to one", "You make four figures. The rest are worked out from them, by adding, until one is left. It is called the Judge."),
                ("Odd and even", "That is all the arithmetic there is, and a computer is made of it. Four figures make 65,536 different charts."),
@@ -46,6 +47,7 @@ def page(n, s):
              '<img class="sheet" src="img/sheet.webp" width="520" height="1090" alt="">')
     kin = "\n".join(f'      <li><a href="https://{m["id"]}-2600.retroverse.studio/"><img src="img/kin-{m["id"]}.webp" width="150" height="314" alt="" loading="lazy">{m["id"].upper()}<span>{html.escape(m["about"])}</span></a></li>'
                     for m in M if m["id"] != n)
+    doc = lambda md, page: page if "more" in s else f"{GH}{n}-2600/blob/main/{md}"      # a machine with a manual has pages of its documents too
     about = "\n".join(f'    <div><h2>{html.escape(h)}</h2><p>{html.escape(t)}</p></div>' for h, t in s["about"])
     url = f"https://{n}-2600.retroverse.studio/"
     hand = saved = ""
@@ -77,8 +79,8 @@ def page(n, s):
     <p class="kind">{s["kind"]}</p>
     <h1>{up}</h1>
     <p class="line">{html.escape(s["line"])}</p>
-    <p class="state">{html.escape(s["state"])}</p>
-    <p class="act"><button class="go" id="lift" type="button" aria-pressed="false">Lift the sheet</button><a href="{GH}{n}-2600/blob/main/JOURNAL.md">Watch it being made</a>{saved}</p>
+    <p class="state">{html.escape(s["state"])}{s.get("more", "")}</p>
+    <p class="act"><button class="go" id="lift" type="button" aria-pressed="false">Lift the sheet</button><a href="{doc("JOURNAL.md", "journal.html")}">Watch it being made</a>{saved}</p>
   </div>
   <div class="stand" id="stand">{stand}</div>
 </header>
@@ -96,7 +98,7 @@ def page(n, s):
 </main>
 <footer>
   <p>{FAIR}</p>
-  <p>{up} is Michael Borck’s idea, made with the help of generative AI models, the paintings here included. <a href="{GH}{n}-2600/blob/main/AI-USE.md">How AI was used</a> says which parts. It is free, and <a href="{GH}{n}-2600">the code is open</a>.</p>
+  <p>{up} is Michael Borck’s idea, made with the help of generative AI models, the paintings here included. <a href="{doc("AI-USE.md", "ai-use.html")}">How AI was used</a> says which parts. It is free, and <a href="{GH}{n}-2600">the code is open</a>.</p>
   <p>From <a href="https://2600.retroverse.studio/">RetroVerse 2600</a>. Not made or endorsed by Atari.</p>
 </footer>
 <script src="sheet.js"></script>
