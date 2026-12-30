@@ -35,3 +35,5 @@
 **A chart through the sheet, 2026-12-30.** BIORON is being built, and its cartridge sends a chart to a phone. Its front page stays covered and hands the chart on to its report, as ESPERON's and SABLON's did.
 
 **BIORON's manual, 2026-12-30.** It is written, and its front page links to it from under the sheet.
+
+**The fourth sheet comes off, 2026-12-30.** BIORON has a page that plays it, and a trailer. Seven machines are on, and only RUNON is left.
