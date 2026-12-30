@@ -24,7 +24,8 @@ SOON = {
     "bioron": dict(
         light="#ff9a3c", dark="#3d1602", kind="Biorhythms for the Atari 2600",
         line="Enter a birthday and see three waves, for body, feelings and mind. They rise and fall in 23, 28 and 33 days.",
-        state="There is a plan and no cartridge yet. Three waves that scroll smoothly come first.",
+        digits=25, saved="Charts",
+        state="The cartridge prints a chart for one or for two, reads it, and sends it to a phone. The manual comes next.",
         about=[("The craze", "Biorhythms were a craze in the 1970s, with their own calculators and arcade machines. This is the cartridge that should have been on the shelf in 1977."),
                ("Once in a life", "All three waves start together on the day you are born. They do it again after 21,252 days, when you are a little over 58."),
                ("It does not work", "The sums are exact. The idea has been tested many times, and there is nothing in it.")]),
@@ -44,7 +45,7 @@ def page(n, s):
     hand = saved = ""
     if "digits" in s:                    # the code on the television leads to this page, and the reading is at report.html
         hand = f'''\n<script>if (/^#\\d{{{s["digits"]}}}$/.test(location.hash)) location.replace("report.html" + location.hash);</script>'''
-        saved = '<a href="report.html">Readings</a>'
+        saved = f'<a href="report.html">{s.get("saved", "Readings")}</a>'
     return f'''<!doctype html>
 <html lang="en">
 <!-- Written by tools/soon.py in github.com/retroverse-studios/fortune-machines -->
