@@ -19,7 +19,7 @@ SOON = {
         line="A bag of stones with a rune on each. Shake it and draw three: how it is, the snag, and something to try.",
         digits=9,
         state="The cartridge draws three stones, reads them, and sends them to a phone.",
-        more=' There is <a href="manual.html">a manual</a>, with all 69 runes in it.',
+        more=' There is <a href="manual.html">a manual</a>, with all 69 runes in it, and <a href="print.html">a box, labels and a poster</a> to print.',
         about=[("Three bags", "Choose the Elder Futhark, the Younger Futhark that the Vikings used, or the Anglo-Saxon runes. Each bag has words of its own."),
                ("Letters", "Runes were letters, and people wrote with them. Reading them for yourself, as people do now, is mostly modern."),
                ("What these are not", "Hate groups misuse some runes. RUNON does not. A rune is always shown with its name and its place in its row, and none is used as an emblem.")]),
