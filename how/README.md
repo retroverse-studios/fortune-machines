@@ -1,6 +1,6 @@
 # How it works, on every machine
 
-Down on the title opens one page: WHAT YOU DO in yellow, WHAT IT DOES in blue, WHAT IT IS FOR in green. Down again draws a QR code that opens the machine's manual on a phone. NUMERON, ASTRON, ARCANON, HEXON and ESPERON have it.
+Down on the title opens one page: WHAT YOU DO in yellow, WHAT IT DOES in blue, WHAT IT IS FOR in green. Down again draws a QR code that opens the machine's manual on a phone. All seven machines that have a cartridge have it.
 
 To give it to a new machine, copy `src/how.inc`, `tools/how.py` and `tests/test_how.py` from [esperon-2600](https://github.com/retroverse-studios/esperon-2600) unchanged, and write its words in `words/how.txt`. It needs:
 

@@ -33,3 +33,5 @@
 **The third sheet comes off, 2026-12-29.** SABLON has a page that plays it. Six machines are on, and RUNON and BIORON are left.
 
 **A chart through the sheet, 2026-12-30.** BIORON is being built, and its cartridge sends a chart to a phone. Its front page stays covered and hands the chart on to its report, as ESPERON's and SABLON's did.
+
+**BIORON's manual, 2026-12-30.** It is written, and its front page links to it from under the sheet.
