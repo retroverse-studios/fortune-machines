@@ -16,9 +16,11 @@ READY = {m["id"] for m in M if m.get("ready")}
 SOON = {
     "runon": dict(
         light="#e0a765", dark="#2e1a0c", kind="A rune toy for the Atari 2600",
-        line="A bag of stones with a rune on each. Draw some, or cast them all on a cloth and read the ones that land face up.",
-        state="There is a plan and no cartridge yet. Drawing every rune clearly comes first.",
-        about=[("Three bags", "Choose the Elder Futhark, the Younger Futhark that the Vikings used, or the Anglo-Saxon runes. Each bag will have words of its own."),
+        line="A bag of stones with a rune on each. Shake it and draw three: how it is, the snag, and something to try.",
+        digits=9,
+        state="The cartridge draws three stones, reads them, and sends them to a phone.",
+        more=' There is <a href="manual.html">a manual</a>, with all 69 runes in it.',
+        about=[("Three bags", "Choose the Elder Futhark, the Younger Futhark that the Vikings used, or the Anglo-Saxon runes. Each bag has words of its own."),
                ("Letters", "Runes were letters, and people wrote with them. Reading them for yourself, as people do now, is mostly modern."),
                ("What these are not", "Hate groups misuse some runes. RUNON does not. A rune is always shown with its name and its place in its row, and none is used as an emblem.")]),
 }
