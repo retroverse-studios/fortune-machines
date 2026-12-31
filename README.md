@@ -9,7 +9,7 @@ An arcade of fortune tellers for the Atari 2600, at **https://fortune.retroverse
 | [ARCANON](https://github.com/retroverse-studios/arcanon-2600) | Tarot cards | [Play](https://arcanon-2600.retroverse.studio/) |
 | [HEXON](https://github.com/retroverse-studios/hexon-2600) | The I Ching, with three coins | [Throw the coins](https://hexon-2600.retroverse.studio/) |
 | [ESPERON](https://github.com/retroverse-studios/esperon-2600) | Lenormand cards, and a dice game | [Take a card](https://esperon-2600.retroverse.studio/) |
-| [RUNON](https://github.com/retroverse-studios/runon-2600) | Runes | [Its page](https://runon-2600.retroverse.studio/) |
+| [RUNON](https://github.com/retroverse-studios/runon-2600) | Runes, three from a bag | [Shake the bag](https://runon-2600.retroverse.studio/) |
 | [SABLON](https://github.com/retroverse-studios/sablon-2600) | Geomancy, marks in the sand | [Poke the sand](https://sablon-2600.retroverse.studio/) |
 | [BIORON](https://github.com/retroverse-studios/bioron-2600) | Biorhythms | [Drop a coin](https://bioron-2600.retroverse.studio/) |
 
@@ -19,7 +19,7 @@ NUMERON, ASTRON, ARCANON, HEXON, ESPERON and BIORON each have a bigger version f
 
 ## Working on the page
 
-`site/` is the page, with nothing to build and nothing loaded from anywhere else. `python3 tools/page.py` writes `site/index.html` from the list of machines at its top. To take a sheet off for good, give the machine `ready=True` and run it again. `python3 tools/soon.py` writes the pages of the unfinished ones, into their folders beside this one. `tools/paint.py` made the paintings and `tools/cut.py` cuts them.
+`site/` is the page, with nothing to build and nothing loaded from anywhere else. `python3 tools/page.py` writes `site/index.html` from the list of machines at its top. To take a sheet off for good, give the machine `ready=True` and run it again. `python3 tools/soon.py` wrote the pages of the unfinished ones, into their folders beside this one, and has none left to write. `tools/paint.py` made the paintings and `tools/cut.py` cuts them.
 
 The [journal](JOURNAL.md) tells how it was made.
 

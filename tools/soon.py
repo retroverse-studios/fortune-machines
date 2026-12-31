@@ -2,7 +2,9 @@
 
     python3 tools/soon.py
 
-It fills ../runon-2600/site and so on. Every page stands by itself: the pictures,
+All eight machines are finished, so SOON is empty and this writes nothing. It is here for the next one.
+
+It filled ../runon-2600/site and so on. Every page stands by itself: the pictures,
 fonts and styles are copied in. When a machine gets a page of its own making,
 take it out of SOON, so that this does not write over it. Needs Pillow.
 """
@@ -14,15 +16,6 @@ from page import M, GH, HERE, COUNT
 SITE = os.path.join(HERE, "site")
 READY = {m["id"] for m in M if m.get("ready")}
 SOON = {
-    "runon": dict(
-        light="#e0a765", dark="#2e1a0c", kind="A rune toy for the Atari 2600",
-        line="A bag of stones with a rune on each. Shake it and draw three: how it is, the snag, and something to try.",
-        digits=9,
-        state="The cartridge draws three stones, reads them, and sends them to a phone.",
-        more=' There is <a href="manual.html">a manual</a>, with all 69 runes in it, and <a href="print.html">a box, labels and a poster</a> to print.',
-        about=[("Three bags", "Choose the Elder Futhark, the Younger Futhark that the Vikings used, or the Anglo-Saxon runes. Each bag has words of its own."),
-               ("Letters", "Runes were letters, and people wrote with them. Reading them for yourself, as people do now, is mostly modern."),
-               ("What these are not", "Hate groups misuse some runes. RUNON does not. A rune is always shown with its name and its place in its row, and none is used as an emblem.")]),
 }
 FAIR = "It is for fun. There is no scientific evidence that it tells you anything, and nothing here predicts anything."
 

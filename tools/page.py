@@ -20,7 +20,7 @@ M = [
          real="The coins, which are fair."),
     dict(id="esperon", about="Lenormand cards", line="Shuffle thirty-six plain pictures and read the ones around yours, in pairs. They began as a board game with dice, and you can play that too.", ready=True, big=True,
          real="The shuffle and the dice, which are fair. So is the board game."),
-    dict(id="runon", about="Runes", line="Three old rows of runes in a bag of stones, and a cloth to cast them on.", sheet="c",
+    dict(id="runon", about="Runes", line="Ask it something, shake the bag and draw three stones: how it is, the snag, and something to try. There are three bags, one for each old row of runes.", ready=True,
          real="The letters. People wrote with them for over a thousand years."),
     dict(id="sablon", about="Geomancy", line="Ask it a yes or no question and tap marks in the sand, without counting. Odd and even do the rest.", ready=True,
          real="The sums, which are only odd and even."),
@@ -60,7 +60,7 @@ PAGE = f'''<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Fortune Machines: an arcade for the Atari 2600</title>
-<meta name="description" content="Fortune tellers for the Atari 2600: numbers, stars, tarot cards and more to come. Play them in your browser. For fun: none of them predicts anything.">
+<meta name="description" content="Fortune tellers for the Atari 2600: numbers, stars, tarot cards, coins, runes and marks in the sand. Play them in your browser. For fun: none of them predicts anything.">
 <meta property="og:title" content="The Fortune Machines">
 <meta property="og:description" content="A penny arcade of fortune tellers for the Atari 2600. Play them in your browser.">
 <meta property="og:type" content="website">
@@ -73,7 +73,7 @@ PAGE = f'''<!doctype html>
 <header>
   <h1>The Fortune Machines</h1>
   <div>
-    <p>An arcade of fortune tellers for the Atari 2600, and you can play them here in your browser. {COUNT[len(ready)].capitalize()} are switched on. The others are still under their sheets.</p>
+    <p>An arcade of fortune tellers for the Atari 2600, and you can play them here in your browser. {COUNT[len(ready)].capitalize()} are switched on{', and the others are still under their sheets' if len(ready) < len(M) else ', and that is all of them'}.</p>
     <p class="act"><button class="go" type="button" id="coin">Drop a coin and let it choose</button></p>
     <p id="chose" role="status"></p>
   </div>
@@ -94,7 +94,7 @@ PAGE = f'''<!doctype html>
   <section class="how">
     <div>
       <h2>Take it home</h2>
-      <p>Each machine is a cartridge for a console from 1977. The files are free: play them here, in the Stella emulator, or from a flash cartridge on a real Atari. The seven that work each have a manual, and a box and a label to print.</p>
+      <p>Each machine is a cartridge for a console from 1977. The files are free: play them here, in the Stella emulator, or from a flash cartridge on a real Atari. Each has a manual, and a box and a label to print.</p>
       <p>When a reading ends, the Atari draws a code for your phone to read. The page it opens can print the reading, or keep it in your own browser. Nothing is sent to us.</p>
     </div>
     <div>
