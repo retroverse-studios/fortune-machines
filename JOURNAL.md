@@ -39,3 +39,5 @@
 **The fourth sheet comes off, 2026-12-30.** BIORON has a page that plays it, and a trailer. Seven machines are on, and only RUNON is left.
 
 **The last sheet comes off, 2026-12-31.** RUNON has a page that plays it. All eight machines are on. The four newest machines' pages had pictures of their neighbours still covered up, and those are lit now too.
+
+**All eight have a big one, 2026-12-31.** SABLON was the last machine with no web version. It has one now, and its front page here links to it.

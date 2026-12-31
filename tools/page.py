@@ -22,7 +22,7 @@ M = [
          real="The shuffle and the dice, which are fair. So is the board game."),
     dict(id="runon", about="Runes", line="Ask it something, shake the bag and draw three stones: how it is, the snag, and something to try. There are three bags, one for each old row of runes.", ready=True, big=True,
          real="The letters. People wrote with them for over a thousand years."),
-    dict(id="sablon", about="Geomancy", line="Ask it a yes or no question and tap marks in the sand, without counting. Odd and even do the rest.", ready=True,
+    dict(id="sablon", about="Geomancy", line="Ask it a yes or no question and tap marks in the sand, without counting. Odd and even do the rest.", ready=True, big=True,
          real="The sums, which are only odd and even."),
     dict(id="bioron", about="Biorhythms", line="Enter a birthday, and a very sure computer prints three waves for your body, your feelings and your mind.", ready=True, big=True,
          real="The sums. The idea has been tested many times, and it does not work."),
