@@ -12,13 +12,16 @@
 <meta property="og:image" content="https://fortune.retroverse.studio/img/card.jpg">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="trailer/player.css">
+<script src="trailer/player.js" defer></script>
 </head>
 <body>
-<header>
+<header data-trailer-stage>
   <h1>The Fortune Machines</h1>
   <div>
     <p>An arcade of fortune tellers for the Atari 2600, and you can play them here in your browser. Eight are switched on, and that is all of them.</p>
-    <p class="act"><button class="go" type="button" id="coin">Drop a coin and let it choose</button></p>
+    <p class="act"><button class="go" type="button" id="coin">Drop a coin and let it choose</button>
+<!-- trailer --><a class="go plain" data-poster="trailer/fortune-machines.jpg" data-trailer data-captions="trailer/fortune-machines.vtt" href="trailer/fortune-machines.mp4" aria-label="Watch the Fortune Machines trailer, 54 seconds">Watch the trailer <span class="rv-time">0:54</span></a><!-- /trailer --></p>
     <p id="chose" role="status"></p>
   </div>
 </header>

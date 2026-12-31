@@ -19,6 +19,8 @@ button { background: none; color: var(--ink); border: 2px solid var(--soft); }
 button:hover { border-color: var(--brass); }
 .go { background: var(--brass); border: 2px solid var(--brass); color: #1c0f00; }
 .go:hover { background: #ffc95a; }
+.go.plain { background: none; color: var(--ink); border-color: var(--soft); }
+.go.plain:hover { border-color: var(--brass); }
 
 .aisle { overflow-x: auto; scrollbar-color: var(--wood) #000; outline-offset: -3px; }
 .aisle ul { display: flex; list-style: none; margin: 0; padding: 0 calc(var(--side) - 2rem) 1.6rem; width: max-content; }

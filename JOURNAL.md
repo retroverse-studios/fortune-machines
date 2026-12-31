@@ -41,3 +41,5 @@
 **The last sheet comes off, 2026-12-31.** RUNON has a page that plays it. All eight machines are on. The four newest machines' pages had pictures of their neighbours still covered up, and those are lit now too.
 
 **All eight have a big one, 2026-12-31.** SABLON was the last machine with no web version. It has one now, and its front page here links to it.
+
+**A trailer for all eight, 2026-12-31.** It starts with the machines under their sheets and ends with all eight lit. Three of them tell you to take a coat. It is behind a button at the top of the page.
