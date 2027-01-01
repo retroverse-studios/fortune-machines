@@ -18,15 +18,15 @@ SOON = {
     "bestion": dict(
         light="#ffb347", dark="#4a0d0a", kind="The Chinese years, for the Atari 2600",
         line="Enter a birthday and turn a wheel of years. Twelve beasts go by, slower and slower, and it stops at yours.",
-        state="Coming soon. There is a first cartridge. Its title screen, readings for two people and a code for a phone are still to be made.",
+        state="Coming soon. The cartridge has its title and its readings. Readings for two people, a code for a phone and a manual are still to be made.",
         about=[("Twelve beasts", "Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog and Pig. Each year has one, and an element too: wood, fire, earth, metal or water."),
                ("Placemats get it wrong", "A Chinese year begins at the New Year, between 21 January and 20 February. Somebody born on 5 February 1985 is a Rat, and a restaurant placemat says Ox."),
                ("200 years of New Years", "The cartridge knows the day of each one from 1900 to 2099. They were worked out from the Sun and the Moon.")],
         big=dict(
             kind="The Chinese years, for the web",
             line="Twelve beasts, one for each year, and a wheel that stops at yours. This is the bigger version, for the browser.",
-            state="Coming soon. The Atari 2600 version comes first, and there is a first cartridge of it.",
-            about=[("Small one first", "The Atari cartridge has 32 kilobytes for everything, so its words are short and its pictures are plain. This version starts from them."),
+            state="Coming soon. The Atari 2600 version comes first, and it can be played already.",
+            about=[("Small one first", "The Atari cartridge has 64 kilobytes for everything, so its words are short and its pictures are plain. This version starts from them."),
                    ("Where you were born", "The calendar goes by Chinese time. Near a New Year it can already be the next year in Beijing, and the plan is to show both dates."),
                    ("More than one of you", "The plan has several people on one wheel, and who gets on with whom by tradition.")])),
 }
