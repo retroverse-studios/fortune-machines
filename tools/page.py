@@ -26,7 +26,7 @@ M = [
          real="The sums, which are only odd and even."),
     dict(id="bioron", about="Biorhythms", line="Enter a birthday, and a very sure computer prints three waves for your body, your feelings and your mind.", ready=True, big=True,
          real="The sums. The idea has been tested many times, and it does not work."),
-    dict(id="bestion", about="Chinese horoscope", line="Enter a birthday and turn a wheel of Chinese years. Twelve animals go by, and it stops at yours.", sheet="a",
+    dict(id="bestion", about="Chinese horoscope", line="Enter a birthday and turn a wheel of Chinese years. Twelve animals go by, and it stops at yours.", sheet="a", big=True,
          real="The dates. Each New Year from 1900 to 2099 was worked out from the Sun and the Moon."),
 ]
 
@@ -45,6 +45,8 @@ def machine(m):
     about = f'<p>{html.escape(m["line"])}</p>'
     if not m.get("ready"):
         about = f'<div class="hidden" id="about-{n}" hidden>{about}<p><a href="https://{n}-2600.retroverse.studio/">{m.get("go", "See its page")}</a></p></div>'
+        if m.get("big"):
+            act += f'<a href="https://{n}.retroverse.studio/">The big web version</a>'
     return f'''      <li class="machine{' ready' if m.get('ready') else ''}" id="{n}">
         <div class="stand">{pics}</div>
         <h2>{up}</h2>
@@ -94,7 +96,7 @@ PAGE = f'''<!doctype html>
   </div>
   <section class="real">
     <h2>What is real in each</h2>
-    <p>They are for fun. There is no scientific evidence that any of this tells you anything, and none of the machines predicts the future. Something in each of them is real, though. Mistakes may remain. If you find one, please <a href="{GH}fortune-machines/issues">tell us</a>.</p>
+    <p>They are for fun. There is no scientific evidence that any of this tells you anything, and none of the machines predicts the future. Something in each of them is real, though.</p>
     <dl>
 {chr(10).join(f'      <div><dt>{m["id"].upper()}</dt><dd>{html.escape(m["real"])}</dd></div>' for m in M)}
     </dl>
@@ -108,7 +110,7 @@ PAGE = f'''<!doctype html>
     <div>
       <h2>Who made them</h2>
       <p>The Fortune Machines are Michael Borck’s idea, made with the help of generative AI models, the paintings here included. <a href="{GH}fortune-machines/blob/main/AI-USE.md">How it was made</a> says which parts. The people who worked out how to program the Atari 2600 are the experts, and every machine stands on what they found.</p>
-      <p>Everything is free and <a href="{GH}">the code is open</a>. More games are at <a href="https://2600.retroverse.studio/">RetroVerse 2600</a>, from <a href="https://retroverse.studio/">RetroVerse Studios</a>. They are not made or endorsed by Atari.</p>
+      <p>Everything is free and <a href="{GH}">the code is open</a>. More games are at <a href="https://2600.retroverse.studio/">RetroVerse 2600</a>, from <a href="https://retroverse.studio/">RetroVerse Studios</a>. They are not made or endorsed by Atari. Mistakes may remain. If you find one, please <a href="{GH}fortune-machines/issues">tell us</a>.</p>
     </div>
   </section>
 </main>

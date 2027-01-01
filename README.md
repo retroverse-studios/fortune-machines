@@ -16,11 +16,11 @@ An arcade of fortune tellers for the Atari 2600, at **https://fortune.retroverse
 
 They are for fun. There is no scientific evidence that any of this tells anybody anything, and none of the machines predicts the future. Mistakes may remain. If you find one, please [tell us](https://github.com/retroverse-studios/fortune-machines/issues).
 
-The first eight have a bigger version for the web as well: [NUMERON](https://numeron.retroverse.studio/), [ASTRON](https://astron.retroverse.studio/), [ARCANON](https://arcanon.retroverse.studio/), [HEXON](https://hexon.retroverse.studio/), [ESPERON](https://esperon.retroverse.studio/), [SABLON](https://sablon.retroverse.studio/), [BIORON](https://bioron.retroverse.studio/) and [RUNON](https://runon.retroverse.studio/).
+All nine have a bigger version for the web as well: [NUMERON](https://numeron.retroverse.studio/), [ASTRON](https://astron.retroverse.studio/), [ARCANON](https://arcanon.retroverse.studio/), [HEXON](https://hexon.retroverse.studio/), [ESPERON](https://esperon.retroverse.studio/), [SABLON](https://sablon.retroverse.studio/), [BIORON](https://bioron.retroverse.studio/), [RUNON](https://runon.retroverse.studio/) and [BESTION](https://bestion.retroverse.studio/).
 
 ## Working on the page
 
-`site/` is the page, with nothing to build and nothing loaded from anywhere else. `python3 tools/page.py` writes `site/index.html` from the list of machines at its top. To take a sheet off for good, give the machine `ready=True` and run it again. `python3 tools/soon.py` writes the pages of the unfinished ones, into their folders beside this one. BESTION is the only one now, and both its versions have a page. `tools/paint.py` made the paintings and `tools/cut.py` cuts them.
+`site/` is the page, with nothing to build and nothing loaded from anywhere else. `python3 tools/page.py` writes `site/index.html` from the list of machines at its top. To take a sheet off for good, give the machine `ready=True` and run it again. `python3 tools/soon.py` writes the pages of the unfinished ones, into their folders beside this one. The BESTION cartridge is the only one now. `tools/paint.py` made the paintings and `tools/cut.py` cuts them.
 
 The [journal](JOURNAL.md) tells how it was made.
 
