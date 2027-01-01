@@ -26,6 +26,8 @@ M = [
          real="The sums, which are only odd and even."),
     dict(id="bioron", about="Biorhythms", line="Enter a birthday, and a very sure computer prints three waves for your body, your feelings and your mind.", ready=True, big=True,
          real="The sums. The idea has been tested many times, and it does not work."),
+    dict(id="bestion", about="Chinese years", line="Enter a birthday and turn a wheel of years. Twelve beasts go by, and it stops at yours.", sheet="a",
+         real="The dates. Each New Year from 1900 to 2099 was worked out from the Sun and the Moon."),
 ]
 
 
@@ -53,7 +55,10 @@ def machine(m):
 
 
 ready = [m for m in M if m.get("ready")]
-COUNT = "no one two three four five six seven eight".split()
+COUNT = "no one two three four five six seven eight nine".split()
+off = len(M) - len(ready)
+SHEETED = (", and that is all of them" if not off else ", and one more is under its sheet, still being made" if off == 1
+           else ", and the others are still under their sheets")
 PAGE = f'''<!doctype html>
 <html lang="en">
 <head>
@@ -68,13 +73,16 @@ PAGE = f'''<!doctype html>
 <meta property="og:image" content="https://fortune.retroverse.studio/img/card.jpg">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="trailer/player.css">
+<script src="trailer/player.js" defer></script>
 </head>
 <body>
-<header>
+<header data-trailer-stage>
   <h1>The Fortune Machines</h1>
   <div>
-    <p>An arcade of fortune tellers for the Atari 2600, and you can play them here in your browser. {COUNT[len(ready)].capitalize()} are switched on{', and the others are still under their sheets' if len(ready) < len(M) else ', and that is all of them'}.</p>
-    <p class="act"><button class="go" type="button" id="coin">Drop a coin and let it choose</button></p>
+    <p>An arcade of fortune tellers for the Atari 2600, and you can play them here in your browser. {COUNT[len(ready)].capitalize()} are switched on{SHEETED}.</p>
+    <p class="act"><button class="go" type="button" id="coin">Drop a coin and let it choose</button>
+<!-- trailer --><a class="go plain" data-poster="trailer/fortune-machines.jpg" data-trailer data-captions="trailer/fortune-machines.vtt" href="trailer/fortune-machines.mp4" aria-label="Watch the Fortune Machines trailer, 54 seconds">Watch the trailer <span class="rv-time">0:54</span></a><!-- /trailer --></p>
     <p id="chose" role="status"></p>
   </div>
 </header>

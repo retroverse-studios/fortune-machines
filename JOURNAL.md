@@ -43,3 +43,5 @@
 **All eight have a big one, 2026-12-31.** SABLON was the last machine with no web version. It has one now, and its front page here links to it.
 
 **A trailer for all eight, 2026-12-31.** It starts with the machines under their sheets and ends with all eight lit. Three of them tell you to take a coat. It is behind a button at the top of the page.
+
+**A ninth, under a sheet, 2027-01-01.** Michael asked whether ASTRON should have a Chinese horoscope. It became a machine of its own, BESTION, with a first cartridge the same day. It stands at the end of the row under a dust sheet, as the others did while they were being made. This time the big version has a covered page too. The trailer still says eight, because there were eight when it was made. The painter gave its wheel two tigers and a horse with no head, so the twelve on it are the cartridge's own, put there by a program.

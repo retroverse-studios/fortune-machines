@@ -23,6 +23,7 @@ MACHINES = {
     "runon": ("rough carved oak with iron bands", "a leather bag spilling smooth grey pebbles over a woven cloth, lit by a small fire"),
     "sablon": ("pale sandstone and copper", "a tray of rippled golden desert sand with rows of small round dots poked in it, under a crescent moon"),
     "bioron": ("orange plastic and chrome like a 1970s machine", "a dark square screen like an oscilloscope, with three separate glowing wavy lines one above the other, the top one red, the middle one blue and the bottom one green"),
+    "bestion": ("bright red lacquer with gold trim", "a big round golden wheel with red paper-cut animals round its rim: a rabbit, a tiger, a rooster and a horse, lit by small round red paper lanterns"),
 }
 DARK = ("Painted 1980s video game box art, smooth airbrush, seen straight from the front. "
         "One big old pale grey dust sheet is draped over a tall narrow piece of furniture and hides all of it, like a bedsheet ghost. "
