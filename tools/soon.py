@@ -18,7 +18,8 @@ SOON = {
     "bestion": dict(
         light="#ffb347", dark="#4a0d0a", kind="The Chinese years, for the Atari 2600",
         line="Enter a birthday and turn a wheel of years. Twelve beasts go by, slower and slower, and it stops at yours.",
-        state="Coming soon. The cartridge has its title, and its readings for one person and for two. A code for a phone and a manual are still to be made.",
+        state="Coming soon, and the unfinished cartridge can be played now. It has its title, and its readings for one person and for two. A code for a phone and a manual are still to be made.",
+        play="https://switchbox.retroverse.studio/#games",
         about=[("Twelve beasts", "Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog and Pig. Each year has one, and an element too: wood, fire, earth, metal or water."),
                ("Placemats get it wrong", "A Chinese year begins at the New Year, between 21 January and 20 February. Somebody born on 5 February 1985 is a Rat, and a restaurant placemat says Ox."),
                ("200 years of New Years", "The cartridge knows the day of each one from 1900 to 2099. They were worked out from the Sun and the Moon.")],
@@ -48,6 +49,8 @@ def page(n, s, big=False):
         other = f'<a href="https://{n}-2600.retroverse.studio/">The Atari 2600 version</a>'
     elif "big" in s:
         other = f'<a href="https://{n}.retroverse.studio/">The bigger version</a>'
+    if "play" in s and not big:          # where the unfinished cartridge can be played
+        other = f'<a href="{s["play"]}">Play it on the Switchbox</a>' + other
     hand = saved = ""
     if "digits" in s:                    # the code on the television leads to this page, and the reading is at report.html
         hand = f'''\n<script>if (/^#\\d{{{s["digits"]}}}$/.test(location.hash)) location.replace("report.html" + location.hash);</script>'''
