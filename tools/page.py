@@ -26,7 +26,7 @@ M = [
          real="The sums, which are only odd and even."),
     dict(id="bioron", about="Biorhythms", line="Enter a birthday, and a very sure computer prints three waves for your body, your feelings and your mind.", ready=True, big=True,
          real="The sums. The idea has been tested many times, and it does not work."),
-    dict(id="bestion", about="Chinese years", line="Enter a birthday and turn a wheel of years. Twelve beasts go by, and it stops at yours.", sheet="a",
+    dict(id="bestion", about="Chinese horoscope", line="Enter a birthday and turn a wheel of Chinese years. Twelve animals go by, and it stops at yours.", sheet="a",
          real="The dates. Each New Year from 1900 to 2099 was worked out from the Sun and the Moon."),
 ]
 
@@ -94,7 +94,7 @@ PAGE = f'''<!doctype html>
   </div>
   <section class="real">
     <h2>What is real in each</h2>
-    <p>They are for fun. There is no scientific evidence that any of this tells you anything, and none of the machines predicts the future. Something in each of them is real, though.</p>
+    <p>They are for fun. There is no scientific evidence that any of this tells you anything, and none of the machines predicts the future. Something in each of them is real, though. Mistakes may remain. If you find one, please <a href="{GH}fortune-machines/issues">tell us</a>.</p>
     <dl>
 {chr(10).join(f'      <div><dt>{m["id"].upper()}</dt><dd>{html.escape(m["real"])}</dd></div>' for m in M)}
     </dl>

@@ -16,17 +16,17 @@ SITE = os.path.join(HERE, "site")
 READY = {m["id"] for m in M if m.get("ready")}
 SOON = {
     "bestion": dict(
-        light="#ffb347", dark="#4a0d0a", kind="The Chinese years, for the Atari 2600",
-        line="Enter a birthday and turn a wheel of years. Twelve beasts go by, slower and slower, and it stops at yours.",
+        light="#ffb347", dark="#4a0d0a", kind="Your Chinese horoscope, for the Atari 2600",
+        line="Every Chinese year has an animal. Enter a birthday and turn a wheel of years. Twelve animals go by, slower and slower, and it stops at yours.",
         state="Coming soon, and the unfinished cartridge can be played now. It reads one person or two, and sends the reading to a phone. Its box and label are still to be made.",
         more=' There is <a href="manual.html">a manual</a>.',
-        play="https://switchbox.retroverse.studio/#games", digits=17, saved="Placemats",
-        about=[("Twelve beasts", "Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog and Pig. Each year has one, and an element too: wood, fire, earth, metal or water."),
-               ("Placemats get it wrong", "A Chinese year begins at the New Year, between 21 January and 20 February. Somebody born on 5 February 1985 is a Rat, and a restaurant placemat says Ox."),
+        play="https://switchbox.retroverse.studio/#games", digits=17, saved="Horoscopes",
+        about=[("Twelve animals", "Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog and Pig. Each year has one, and an element too: wood, fire, earth, metal or water."),
+               ("Many lists get it wrong", "A Chinese year begins at the New Year, between 21 January and 20 February. Somebody born on 5 February 1985 is a Rat, and a list that goes by 1985 alone says Ox."),
                ("200 years of New Years", "The cartridge knows the day of each one from 1900 to 2099. They were worked out from the Sun and the Moon.")],
         big=dict(
-            kind="The Chinese years, for the web",
-            line="Twelve beasts, one for each year, and a wheel that stops at yours. This is the bigger version, for the browser.",
+            kind="Your Chinese horoscope, for the web",
+            line="Twelve animals, one for each Chinese year, and a wheel that stops at yours. This is the bigger version, for the browser.",
             state="Coming soon. The Atari 2600 version comes first, and it can be played already.",
             about=[("Small one first", "The Atari cartridge has 64 kilobytes for everything, so its words are short and its pictures are plain. This version starts from them."),
                    ("Where you were born", "The calendar goes by Chinese time. Near a New Year it can already be the next year in Beijing, and the plan is to show both dates."),
@@ -99,7 +99,7 @@ def page(n, s, big=False):
   </section>
 </main>
 <footer>
-  <p>{FAIR}</p>
+  <p>{FAIR} Mistakes may remain. If you find one, please <a href="{GH}{repo}/issues">tell us</a>.</p>
   <p>{up} is Michael Borck’s idea, made with the help of generative AI models, the paintings here included. <a href="{doc("AI-USE.md", "ai-use.html")}">How AI was used</a> says which parts. It is free, and <a href="{GH}{repo}">the code is open</a>.</p>
   <p>From <a href="https://2600.retroverse.studio/">RetroVerse 2600</a>. Not made or endorsed by Atari.</p>
 </footer>

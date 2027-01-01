@@ -12,9 +12,9 @@ An arcade of fortune tellers for the Atari 2600, at **https://fortune.retroverse
 | [RUNON](https://github.com/retroverse-studios/runon-2600) | Runes, three from a bag | [Shake the bag](https://runon-2600.retroverse.studio/) |
 | [SABLON](https://github.com/retroverse-studios/sablon-2600) | Geomancy, marks in the sand | [Poke the sand](https://sablon-2600.retroverse.studio/) |
 | [BIORON](https://github.com/retroverse-studios/bioron-2600) | Biorhythms | [Drop a coin](https://bioron-2600.retroverse.studio/) |
-| [BESTION](https://github.com/retroverse-studios/bestion-2600) | The twelve beasts of the Chinese years | [Coming soon](https://bestion-2600.retroverse.studio/) |
+| [BESTION](https://github.com/retroverse-studios/bestion-2600) | Your Chinese horoscope | [Coming soon](https://bestion-2600.retroverse.studio/) |
 
-They are for fun. There is no scientific evidence that any of this tells anybody anything, and none of the machines predicts the future.
+They are for fun. There is no scientific evidence that any of this tells anybody anything, and none of the machines predicts the future. Mistakes may remain. If you find one, please [tell us](https://github.com/retroverse-studios/fortune-machines/issues).
 
 The first eight have a bigger version for the web as well: [NUMERON](https://numeron.retroverse.studio/), [ASTRON](https://astron.retroverse.studio/), [ARCANON](https://arcanon.retroverse.studio/), [HEXON](https://hexon.retroverse.studio/), [ESPERON](https://esperon.retroverse.studio/), [SABLON](https://sablon.retroverse.studio/), [BIORON](https://bioron.retroverse.studio/) and [RUNON](https://runon.retroverse.studio/).
 
