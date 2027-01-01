@@ -19,7 +19,7 @@ SOON = {
         light="#ffb347", dark="#4a0d0a", kind="Your Chinese horoscope, for the Atari 2600",
         line="Every Chinese year has an animal. Enter a birthday and turn a wheel of years. Twelve animals go by, slower and slower, and it stops at yours.",
         state="Coming soon, and the unfinished cartridge can be played now. It reads one person or two, and sends the reading to a phone. Its box and label are still to be made.",
-        more=' There is <a href="manual.html">a manual</a>.',
+        more=' There is <a href="manual.html">a manual</a>, and <a href="bestion-book.pdf">a book for beginners</a> (PDF, 76 pages).',
         play="https://switchbox.retroverse.studio/#games", digits=17, saved="Horoscopes",
         about=[("Twelve animals", "Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog and Pig. Each year has one, and an element too: wood, fire, earth, metal or water."),
                ("Many lists get it wrong", "A Chinese year begins at the New Year, between 21 January and 20 February. Somebody born on 5 February 1985 is a Rat, and a list that goes by 1985 alone says Ox."),
