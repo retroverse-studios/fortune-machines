@@ -18,7 +18,8 @@ SOON = {
     "bestion": dict(
         light="#ffb347", dark="#4a0d0a", kind="The Chinese years, for the Atari 2600",
         line="Enter a birthday and turn a wheel of years. Twelve beasts go by, slower and slower, and it stops at yours.",
-        state="Coming soon, and the unfinished cartridge can be played now. It has its readings for one person and for two, and a code that sends them to a phone. A manual is still to be made.",
+        state="Coming soon, and the unfinished cartridge can be played now. It reads one person or two, and sends the reading to a phone. Its box and label are still to be made.",
+        more=' There is <a href="manual.html">a manual</a>.',
         play="https://switchbox.retroverse.studio/#games", digits=17, saved="Placemats",
         about=[("Twelve beasts", "Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog and Pig. Each year has one, and an element too: wood, fire, earth, metal or water."),
                ("Placemats get it wrong", "A Chinese year begins at the New Year, between 21 January and 20 February. Somebody born on 5 February 1985 is a Rat, and a restaurant placemat says Ox."),
@@ -41,7 +42,7 @@ def page(n, s, big=False):
     kin = "\n".join(f'      <li><a href="https://{m["id"]}-2600.retroverse.studio/"><img src="img/kin-{m["id"]}.webp" width="150" height="314" alt="" loading="lazy">{m["id"].upper()}<span>{html.escape(m["about"])}</span></a></li>'
                     for m in M if m["id"] != n)
     repo = n if big else f"{n}-2600"
-    doc = lambda md, page: page if "more" in s else f"{GH}{repo}/blob/main/{md}"      # a machine with a manual has pages of its documents too
+    doc = lambda md, page: page if "more" in s and not big else f"{GH}{repo}/blob/main/{md}"      # a machine with a manual has pages of its documents too
     about = "\n".join(f'    <div><h2>{html.escape(h)}</h2><p>{html.escape(t)}</p></div>' for h, t in s["about"])
     url = f"https://{repo}.retroverse.studio/"
     other = ""
@@ -80,7 +81,7 @@ def page(n, s, big=False):
     <p class="kind">{s["kind"]}</p>
     <h1>{up}</h1>
     <p class="line">{html.escape(s["line"])}</p>
-    <p class="state">{html.escape(s["state"])}{s.get("more", "")}</p>
+    <p class="state">{html.escape(s["state"])}{"" if big else s.get("more", "")}</p>
     <p class="act"><button class="go" id="lift" type="button" aria-pressed="false">Lift the sheet</button><a href="{doc("JOURNAL.md", "journal.html")}">Watch it being made</a>{other}{saved}</p>
   </div>
   <div class="stand" id="stand">{stand}</div>
