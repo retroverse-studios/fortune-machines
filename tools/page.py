@@ -77,6 +77,7 @@ PAGE = f'''<!doctype html>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="trailer/player.css">
 <script src="trailer/player.js" defer></script>
+<script src="https://2600.retroverse.studio/bar.js" defer></script>
 </head>
 <body>
 <header data-trailer-stage>
