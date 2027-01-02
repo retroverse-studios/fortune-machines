@@ -47,3 +47,5 @@
 **A ninth, under a sheet, 2027-01-01.** Michael asked whether ASTRON should have a Chinese horoscope. It became a machine of its own, BESTION, with a first cartridge the same day. It stands at the end of the row under a dust sheet, as the others did while they were being made. This time the big version has a covered page too. The trailer still says eight, because there were eight when it was made. The painter gave its wheel two tigers and a horse with no head, so the twelve on it are the cartridge's own, put there by a program.
 
 **The ninth sheet comes off, 2027-01-02.** BESTION has a page that plays it, and a box, labels and a poster. All nine machines are on.
+
+**Nine in the trailer, 2027-01-02.** BESTION is under a sheet at the start with the others, and lit at the end. Its advice is that they owe you a biscuit.
