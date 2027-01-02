@@ -26,7 +26,7 @@ M = [
          real="The sums, which are only odd and even."),
     dict(id="bioron", about="Biorhythms", line="Enter a birthday, and a very sure computer prints three waves for your body, your feelings and your mind.", ready=True, big=True,
          real="The sums. The idea has been tested many times, and it does not work."),
-    dict(id="bestion", about="Chinese horoscope", line="Enter a birthday and turn a wheel of Chinese years. Twelve animals go by, and it stops at yours.", sheet="a", big=True,
+    dict(id="bestion", about="Chinese horoscope", line="Enter a birthday and turn a wheel of Chinese years. Twelve animals go by, and it stops at yours.", ready=True, big=True,
          real="The dates. Each New Year from 1900 to 2099 was worked out from the Sun and the Moon."),
 ]
 
@@ -67,7 +67,7 @@ PAGE = f'''<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Fortune Machines: an arcade for the Atari 2600</title>
-<meta name="description" content="Fortune tellers for the Atari 2600: numbers, stars, tarot cards, coins, runes and marks in the sand. Play them in your browser. For fun: none of them predicts anything.">
+<meta name="description" content="Fortune tellers for the Atari 2600: numbers, stars, tarot cards, coins, runes, marks in the sand and a Chinese horoscope. Play them in your browser. For fun: none of them predicts anything.">
 <meta property="og:title" content="The Fortune Machines">
 <meta property="og:description" content="A penny arcade of fortune tellers for the Atari 2600. Play them in your browser.">
 <meta property="og:type" content="website">

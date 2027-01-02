@@ -12,7 +12,7 @@ The Fortune Machines' front page is made with the help of generative AI models. 
 
 ## What I did
 
-I asked for the first three machines, chose what would follow them, and agreed to the names. I said when the sheets should come off HEXON, ESPERON and SABLON. I asked for one place where the Atari 2600 ones can be found together, and said that everything is to be free. I asked for BESTION, chose its name, and asked for its two pages. I asked for the trailer, read its script before it was made, and watched it before it went on the page.
+I asked for the first three machines, chose what would follow them, and agreed to the names. I said when the sheets should come off HEXON, ESPERON, SABLON and BESTION. I asked for one place where the Atari 2600 ones can be found together, and said that everything is to be free. I asked for BESTION, chose its name, and asked for its two pages. I asked for the trailer, read its script before it was made, and watched it before it went on the page.
 
 I have followed the Atari 2600 scene for years and I am not an expert on this machine. The people who worked out how to program it are.
 

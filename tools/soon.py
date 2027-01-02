@@ -2,7 +2,9 @@
 
     python3 tools/soon.py
 
-It fills ../bestion-2600/site and so on, and for a machine whose bigger version has a folder too, that one's site/
+All nine machines are finished, so SOON is empty and this writes nothing. It is here for the next one.
+
+It filled ../bestion-2600/site and so on, and for a machine whose bigger version had a folder too, that one's site/
 with a page under the same sheet. Every page stands by itself: the pictures,
 fonts and styles are copied in. When a machine gets a page of its own making,
 take it out of SOON, so that this does not write over it. Needs Pillow.
@@ -15,15 +17,6 @@ from page import M, GH, HERE, COUNT
 SITE = os.path.join(HERE, "site")
 READY = {m["id"] for m in M if m.get("ready")}
 SOON = {
-    "bestion": dict(
-        light="#ffb347", dark="#4a0d0a", kind="Your Chinese horoscope, for the Atari 2600",
-        line="Every Chinese year has an animal. Enter a birthday and turn a wheel of years. Twelve animals go by, slower and slower, and it stops at yours.",
-        state="Coming soon, and the unfinished cartridge can be played now. It reads one person or two, and sends the reading to a phone.",
-        more=' There is <a href="manual.html">a manual</a>, and <a href="bestion-book.pdf">a book for beginners</a> (PDF, 76 pages). To print, there is <a href="print/bestion-poster-a3.pdf">a poster</a>, <a href="print/bestion-box.pdf">a box</a> and its labels, on <a href="print/bestion-labels-a4.pdf">A4</a> or <a href="print/bestion-labels-letter.pdf">Letter</a>.',
-        play="https://switchbox.retroverse.studio/#games", digits=17, saved="Horoscopes",
-        about=[("Twelve animals", "Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog and Pig. Each year has one, and an element too: wood, fire, earth, metal or water."),
-               ("Many lists get it wrong", "A Chinese year begins at the New Year, between 21 January and 20 February. Somebody born on 5 February 1985 is a Rat, and a list that goes by 1985 alone says Ox."),
-               ("200 years of New Years", "The cartridge knows the day of each one from 1900 to 2099. They were worked out from the Sun and the Moon.")]),
 }
 FAIR = "It is for fun. There is no scientific evidence that it tells you anything, and nothing here predicts anything."
 

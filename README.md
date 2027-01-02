@@ -12,7 +12,7 @@ An arcade of fortune tellers for the Atari 2600, at **https://fortune.retroverse
 | [RUNON](https://github.com/retroverse-studios/runon-2600) | Runes, three from a bag | [Shake the bag](https://runon-2600.retroverse.studio/) |
 | [SABLON](https://github.com/retroverse-studios/sablon-2600) | Geomancy, marks in the sand | [Poke the sand](https://sablon-2600.retroverse.studio/) |
 | [BIORON](https://github.com/retroverse-studios/bioron-2600) | Biorhythms | [Drop a coin](https://bioron-2600.retroverse.studio/) |
-| [BESTION](https://github.com/retroverse-studios/bestion-2600) | Your Chinese horoscope | [Coming soon](https://bestion-2600.retroverse.studio/) |
+| [BESTION](https://github.com/retroverse-studios/bestion-2600) | Your Chinese horoscope | [Turn the wheel](https://bestion-2600.retroverse.studio/) |
 
 They are for fun. There is no scientific evidence that any of this tells anybody anything, and none of the machines predicts the future. Mistakes may remain. If you find one, please [tell us](https://github.com/retroverse-studios/fortune-machines/issues).
 
@@ -20,7 +20,7 @@ All nine have a bigger version for the web as well: [NUMERON](https://numeron.re
 
 ## Working on the page
 
-`site/` is the page, with nothing to build and nothing loaded from anywhere else. `python3 tools/page.py` writes `site/index.html` from the list of machines at its top. To take a sheet off for good, give the machine `ready=True` and run it again. `python3 tools/soon.py` writes the pages of the unfinished ones, into their folders beside this one. The BESTION cartridge is the only one now. `tools/paint.py` made the paintings and `tools/cut.py` cuts them.
+`site/` is the page, with nothing to build and nothing loaded from anywhere else. `python3 tools/page.py` writes `site/index.html` from the list of machines at its top. To take a sheet off for good, give the machine `ready=True` and run it again. `python3 tools/soon.py` wrote the pages of the unfinished ones, into their folders beside this one, and has none left to write. `tools/paint.py` made the paintings and `tools/cut.py` cuts them.
 
 The [journal](JOURNAL.md) tells how it was made.
 
